@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marketplace</title>
+
+<style>
+    
+    .card{
+    background:white;
+    padding-bottom:20px;
+    transition:0.4s ease;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+ .card{
+    background:white;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    padding-bottom:20px;
+    transition:0.4s ease;
+    overflow:hidden;
+}
+
+.card:hover{
+    transform:scale(1.08);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card p{
+    color:#555;
+    transition:0.3s ease;
+}
+
+.card:hover p{
+    transform:scale(1.1);
+    color:#76b900;
+}
+.card p{
+    color:#555;
+    transition:0.3s ease;
+    cursor:pointer;
+}
+
+.card p:hover{
+    transform:scale(1.2);
+    color:#76b900;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#eaeaea;
+}
+
+/* Navbar */
+header{
+    background:#000;
+    color:white;
+    padding:20px 50px;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+.search{
+    padding:10px;
+    width:220px;
+}
+
+/* Hero */
+.hero{
+    background:#000;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:50px;
+}
+
+.hero-text h1{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.btn{
+    background:#76b900;
+    color:white;
+    padding:12px 25px;
+    border:none;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.hero img{
+   width: 1000px ;
+   height:200px;
+}
+
+/* Section */
+.section{
+    padding:50px;
+    text-align:center;
+}
+
+.section h2{
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+/* Cards */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.card{
+    background:white;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    padding-bottom:20px;
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin:15px 0;
+}
+
+.card p{
+    color:#555;
+}
+
+/* Banner */
+.banner{
+    background:white;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin:50px;
+    padding:30px;
+}
+
+.banner img{
+    width:50%;
+}
+
+.banner-text{
+    width:40%;
+}
+
+.banner-text h2{
+    color:#76b900;
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+/* Footer */
+footer{
+    background:white;
+    padding:30px 50px;
+    display:flex;
+    justify-content:space-between;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="navbar">
+        <div class="logo">Marketplace</div>
+
+        <nav>
+            <ul>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">Brands</a></li>
+                <li><a href="#">Deals</a></li>
+                <li><a href="#">Support</a></li>
+            </ul>
+        </nav>
+
+        <input type="text" placeholder="Search marketplace " class="search"> 
+        
+    </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+    <div class="hero-text">
+        <h1> More Options.More to Love.</h1>
+        <button class="btn">Buy Now</button>
+    </div>
+
+    <img src="photo_2026-04-25_10-36-45.jpg" alt="">
+</section>
+
+<!-- Section -->
+<section class="section">
+    <h2>Gaming and Entertainment</h2>
+
+    <div class="cards">
+        <div class="card">
+            <img src="photo_2026-04-25_10-27-49.jpg">
+            <h3>Graphics Cards</h3>
+            <p>Shop now ></p>
+        </div>
+
+        <div class="card">
+            <img src="photo_2026-04-25_10-28-17.jpg">
+            <h3>Graphics Cards</h3>
+            <p>Shop now ></p>
+        </div>
+
+        <div class="card">
+            <img src="photo_2026-04-25_10-28-41.jpg">
+            <h3>Graphics Cards</h3>
+            <p>Shop now ></p>
+        </div>
+
+        <div class="card">
+            <img src="photo_2026-04-25_10-28-53.jpg">
+            <h3>Graphics Cards</h3>
+            <p>Shop now ></p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Graphics Cards, Laptops and Embedded Systems</h2>
+
+    <div class="cards">
+        <div class="card">
+            <img src="photo_2026-04-25_10-46-50.jpg">
+            <h3>Networking</h3>
+            <p>Shop now ></p>
+        </div>
+
+        <div class="card">
+            <img src="photo_2026-04-25_10-47-08.jpg">
+            <h3>Networking</h3>
+            <p>Shop now ></p>
+        </div>
+
+        <div class="card">
+            <img src="photo_2026-04-25_10-47-18.jpg">
+            <h3>Networking</h3>
+            <p>Shop now ></p>
+        </div>
+
+        <div class="card">
+            <img src="photo_2026-04-25_10-51-13.jpg">
+            <h3>Networking</h3>
+            <p>Shop now ></p>
+        </div>
+    </div>
+</section>
+<section class="section">
+    <h2>Networking</h2>
+
+    <div class="cards">
+        <div class="card">
+            <img src="photo_2026-04-25_10-51-13.jpg">
+            <h3>Networking</h3>
+            <p>Shop now ></p>
+        </div>
+
+        <div class="card">
+            <img src="photo_2026-04-25_10-50-54.jpg">
+            <h3>Networking</h3>
+            <p>Shop now ></p>
+        </div>
+
+        <div class="card">
+            <img src="photo_2026-04-25_10-51-13.jpg">
+            <h3>Networking</h3>
+            <p>Shop now ></p>
+        </div>
+
+        <div class="card">
+            <img src="photo_2026-04-25_10-51-25.jpg">
+            <h3>Networking</h3>
+            <p>Shop now ></p>
+        </div>
+    </div>
+</section>
+<!-- Banner -->
+<div class="banner">
+    <img src="photo_2026-04-25_10-57-45.jpg">
+    <div class="banner-text">
+        <h2>NVIDIA Deep Learning Institute</h2>
+        <p>Education and Training Solutions to Solve the 
+            <br>
+            worlds most Challenging problems
+        </p>
+        <br>
+        <button class="btn">Get Online Training</button>
+    </div>
+</div>
+
+<footer>
+    
+    
+    <!-- /* <img src="photo_2026-04-25_11-00-25.jpg" alt=""> */ -->
+    <p>© 2024 Marketplace</p> 
+    <p>USA - United States</p>
+    
+</footer>
+
+</body>
+</html>
